@@ -1,20 +1,23 @@
 # Titanic Survival Analysis
 
 ## Objective
-Analyze Titanic dataset to understand survival patterns.
+Analyze the Titanic dataset to understand factors affecting passenger survival.
 
-## Steps
-- Data Cleaning
-- Handling Missing Values
-- Feature Engineering
-- Data Visualization
+## Project Workflow
+- Data Cleaning: Removed irrelevant columns (Name, Ticket, Fare, Cabin)
+- Handling Missing Values: Filled missing values in Age and Embarked
+- Feature Engineering: Converted categorical data into numerical format
+- Exploratory Data Analysis (EDA): Identified patterns using visualizations
 
-## Insights
-- Female passengers had higher survival rate
-- Survival varied based on gender and embarkation
-- Data preprocessing improved analysis
+## Key Insights
+- Female passengers had a significantly higher survival rate than males  
+- Passengers from certain embarkation points had different survival chances  
+- Data preprocessing improved dataset quality and analysis  
 
-## Tools Used
+## Tools & Technologies
 - Python
 - Pandas, NumPy
 - Matplotlib, Seaborn
+
+## Project Link
+This project demonstrates practical skills in data cleaning, analysis, and visualization for real-world datasets.
